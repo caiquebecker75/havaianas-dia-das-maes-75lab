@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=1600"><meta name="robots" content="noindex">
+<title>Capa do PDF</title>
+<!-- Primeira página do PDF (fonte/gerar-pdf.mjs): leva quem recebeu o PDF para a versão em HTML. -->
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Josefin+Sans:wght@600;700&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1600px;height:900px;overflow:hidden;color:#3B332D;font-family:'Nunito Sans',sans-serif}
+body{position:relative;background:#779AA6}
+.cartao{position:absolute;left:70px;top:70px;right:70px;bottom:70px;background:#FFF6EA;clip-path:polygon(0 34px,34px 34px,34px 0,calc(100% - 34px) 0,calc(100% - 34px) 34px,100% 34px,100% calc(100% - 34px),calc(100% - 34px) calc(100% - 34px),calc(100% - 34px) 100%,34px 100%,34px calc(100% - 34px),0 calc(100% - 34px))}
+.topo{position:absolute;left:120px;right:120px;top:120px;display:flex;justify-content:space-between;align-items:center;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:rgba(59,51,45,.7)}
+.topo img{height:30px}
+.rot{position:absolute;left:120px;top:250px;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:16px;letter-spacing:.2em;text-transform:uppercase;color:#882D37}
+h1{position:absolute;left:120px;top:290px;width:880px;font-family:'Fraunces',serif;font-weight:500;font-size:84px;line-height:1.04}
+h1 em{font-style:normal;color:#882D37}
+p{position:absolute;left:120px;top:520px;width:820px;font-size:24px;line-height:1.45;color:rgba(59,51,45,.85)}
+.botao{position:absolute;left:120px;top:640px;display:flex;align-items:center;gap:18px;background:#3B332D;color:#FFF6EA;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:21px;letter-spacing:.12em;text-transform:uppercase;padding:26px 34px 22px}
+.botao svg{width:30px;height:30px;margin-top:-4px}
+.url{position:absolute;left:120px;top:735px;font-family:'Josefin Sans',sans-serif;font-size:17px;color:rgba(59,51,45,.6)}
+.qr{position:absolute;right:140px;top:290px;width:320px;text-align:center}
+.qr img{width:320px;height:320px;display:block;box-shadow:14px 14px 0 #B27945}
+.qr span{display:block;margin-top:34px;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:rgba(59,51,45,.7)}
+</style></head><body>
+<div class="cartao"></div>
+<div class="topo"><span>Havaianas Aura · Dia das Mães · peças de PDV</span><img src="assets/logos/75lab-logo-preto.svg" alt="75 LAB"></div>
+<span class="rot">Antes de começar</span>
+<h1>Esta apresentação foi feita em <em>HTML.</em></h1>
+<p>Este PDF é uma cópia estática. A versão completa tem as fichas das peças, o comparador do conceito com o 3D e as artes planificadas de cada face.</p>
+<div class="botao">Clique aqui para acessar a apresentação completa <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+<span class="url">projetos.75lab.com.br/havaianas-dia-das-maes-75lab</span>
+<div class="qr"><img src="assets/qr/deck.svg" alt=""><span>Ou aponte a câmera do celular</span></div>
+</body></html>
